@@ -1,9 +1,9 @@
 ---
-title: "Casa tradicional luso-brasileira"
+title: "Desenhos de arquitetura tradicional luso-brasileira"
 description: >
-  Documentário da arquitetura doméstica publicada na bibliografia de referência
+  Documentário da arquitetura publicada na bibliografia de referência
 layout: "layouts/splash.njk"
-locale: "pt-BR"
+locale: "pt-PT"
 classes:
   - "splash"
   - "wide"
@@ -15,28 +15,18 @@ header:
 templateEngineOverride: njk,md
 ---
 
-# Coleções especiais # {.wide}
-
-:::text-center
-Em breve.
-:::
-
-```{=html}
-{% include "partials/triptych.njk" %}
-````
-
 # {{ schemata.ui_text[locale].recent_posts }} # {.mb-4 .wide}
 
 ```{=html}
 <div class="row row-cols-md-2 row-cols-xl-3 g-3 mx-5">
-{% for post in collections.casa | reverse %}
+{% for post in collections.w | reverse %}
   {% if loop.index0 < 6 %}
     {% include "partials/card-place.njk" %}
   {% endif %}
 {% endfor %}
 </div>
 <div class="d-flex flex-columns row-cols-md-2 row-cols-lg-3 mx-auto mt-4 justify-content-center">
-  <a type="button" href="/casa/" class="btn btn-outline-primary btn-lg">
+  <a type="button" href="/w/" class="btn btn-outline-primary btn-lg">
     {{ schemata.ui_text[locale].load_all }}
   </a>
 </div>
