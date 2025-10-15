@@ -1,0 +1,9 @@
+[submodule "src/_data/schemata"]
+	path = src/_data/schemata
+	url = ssh://git@codeberg.org/tradicional/schemata.git
+[submodule "tools"]
+	path = tools
+	url = ssh://git@codeberg.org/tradicional/site-tools.git
+[submodule "src/w"]
+	path = src/w
+	url = 
