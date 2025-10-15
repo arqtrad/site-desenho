@@ -6,4 +6,4 @@
 	url = ssh://git@codeberg.org/tradicional/site-tools.git
 [submodule "src/w"]
 	path = src/w
-	url = 
+	url = ssh://git@codeberg.org/tradicional/dwg-data.git
