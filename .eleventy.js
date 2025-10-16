@@ -28,6 +28,8 @@ module.exports = function(eleventyConfig) {
   *************************/
   // Copy assets/ to _site/assets
   eleventyConfig.addPassthroughCopy({"tools/assets": "assets"});
+  eleventyConfig.addPassthroughCopy({"src/assets/dxf": "assets/dxf"});
+  eleventyConfig.addPassthroughCopy({"src/assets/svg": "assets/svg"});
   // eleventyConfig.addPassthroughCopy("src/media/*.jpg");
   // eleventyConfig.addPassthroughCopy("src/dwg");
   eleventyConfig.addPassthroughCopy({ "node_modules/leaflet/dist": "assets/leaflet" });
