@@ -1,16 +1,16 @@
 {
-	"name": "casa",
+	"name": "desenho",
 	"version": "0.1.0",
-	"description": "Casas tradicionais luso-brasileiras",
+	"description": "Desenhos técnicos de arquitetura tradicional luso-brasileira",
 	"keywords": [
-		"casa",
+		"desenho técnico",
 		"galeria",
 		"base de dados",
 		"arquitetura tradicional"
 	],
 	"author": "Pedro P. Palazzo",
-	"license": "CC_BY",
-	"repository": "arqtrad/casa",
+	"license": "CC_B-SAY",
+	"repository": "arqtrad/desenho",
 	"main": "index.js",
 	"scripts": {
 		"11ty": "npx @11ty/eleventy",
@@ -29,10 +29,10 @@
 		"bootstrap": "^5.3.3"
 	},
 	"devDependencies": {
-		"@11ty/eleventy": "^3.0.0",
-		"@11ty/eleventy-fetch": "^4.0.0",
-		"@11ty/eleventy-img": "^3.1.8",
-		"@11ty/eleventy-plugin-rss": "^1.2.0",
+		"@11ty/eleventy": "^3.1.2",
+		"@11ty/eleventy-fetch": "^5.1.0",
+		"@11ty/eleventy-img": "^6.0.4",
+		"@11ty/eleventy-plugin-rss": "^2.0.4",
 		"@knight-lab/timelinejs": "^3.9.3",
 		"autoprefixer": "^10.4.17",
 		"bootstrap-icons": "^1.11.3",

@@ -5,13 +5,13 @@
 const countryEmoji = require('./tools/filters/country-emoji.js');
 const { DateTime } = require('luxon');
 const { EleventyHtmlBasePlugin } = require("@11ty/eleventy");
-const EleventyFetch = require('@11ty/eleventy-fetch');
+const EleventyFetch = require('@11ty/eleventy-fetch'); // Breaking changes from v4, see https://github.com/11ty/eleventy-fetch/releases/tag/v5.0.0 if we run into any trouble.
 const { execSync } = require('child_process'); // Required by pageFind
 const fs = require("fs"); // Required by csv-parse
-const Image = require('@11ty/eleventy-img');
+const Image = require('@11ty/eleventy-img'); // Bumped from v3 to v6, see this if we run into trouble: https://github.com/11ty/eleventy-img/releases
 const nodePandoc = require('node-pandoc');
 const path = require('path'); // Do we still need this?
-const pluginRss = require('@11ty/eleventy-plugin-rss');
+const pluginRss = require('@11ty/eleventy-plugin-rss'); // Bumped from v1 to v2, see here if we run into trouble: https://github.com/11ty/eleventy-plugin-rss/releases/tag/v2.0.0
 const sortByDisplayOrder = require('./tools/utils/sort-by-display-order.js');
 const w3DateFilter = require('./tools/filters/w3-date-filter.js');
 const yaml = require('js-yaml');
@@ -28,8 +28,8 @@ module.exports = function(eleventyConfig) {
   *************************/
   // Copy assets/ to _site/assets
   eleventyConfig.addPassthroughCopy({"tools/assets": "assets"});
-  eleventyConfig.addPassthroughCopy({"src/assets/dxf": "assets/dxf"});
-  eleventyConfig.addPassthroughCopy({"src/assets/svg": "assets/svg"});
+  eleventyConfig.addPassthroughCopy({"src/dxf": "dxf"});
+  eleventyConfig.addPassthroughCopy({"src/svg": "svg"});
   // eleventyConfig.addPassthroughCopy("src/media/*.jpg");
   // eleventyConfig.addPassthroughCopy("src/dwg");
   eleventyConfig.addPassthroughCopy({ "node_modules/leaflet/dist": "assets/leaflet" });
